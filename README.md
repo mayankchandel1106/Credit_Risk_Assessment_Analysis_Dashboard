@@ -32,4 +32,4 @@ To transform raw lending data into meaningful financial insights, demonstrate cr
 **Key Skills Demonstrated:** Financial Data Analysis · Credit Risk Analytics · Business Intelligence · Data Storytelling · Dashboard Development
 
 **Dashboard Screenshot**
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/Credit_Risk_Assessment_Analysis_Dashboard/blob/main/Credit_Risk_Assessment_Analysis_Dashboard_Screenshot.jpg)
